@@ -1,5 +1,3 @@
-**Terms & Conditions**
-
 By inviting or using the bot, these terms will automatically apply to you — you should make sure therefore that you read them carefully before using the bot. You’re not allowed to copy or modify the bot, any part of the bot, or our trademarks in any way. You’re not allowed to attempt to extract the source code of the bot, and you also shouldn’t try to translate the bot into other languages or make derivative versions. The bot itself, and all the trademarks, copyright, database rights, and other intellectual property rights related to it, still belong to c__beck.
 
 c__beck is committed to ensuring that the bot is as useful and efficient as possible. For that reason, we reserve the right to make changes to the bot or to charge for its services, at any time and for any reason. We will never charge you for the bot or its services without making it very clear to you exactly what you’re paying for.
@@ -16,13 +14,13 @@ With respect to c__beck’s responsibility for your use of the bot, when you’r
 
 At some point, we may wish to update the bot. The requirements for Discord may change, and you’ll need to download the updates if you want to keep using the bot. c__beck does not promise that it will always update the bot so that it is relevant to you and/or works with the Discord version that you have installed on your device. However, you promise to always accept updates to the application when offered to you. We may also wish to stop providing the bot, and may terminate use of it at any time without giving notice of termination to you. Unless we tell you otherwise, upon any termination, (a) the rights and licenses granted to you in these terms will end; (b) you must stop using the bot, and (if needed) delete it from your device.
 
-**Changes to This Terms and Conditions**
+## Changes to This Terms and Conditions
 
 I may update our Terms and Conditions from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Terms and Conditions on this page.
 
 These terms and conditions are effective as of 2022-05-24
 
-**Contact Us**
+## Contact Us
 
 If you have any questions or suggestions about my Terms and Conditions, do not hesitate to contact me at https://github.com/c-bec-k/fateBot/issues.
 
